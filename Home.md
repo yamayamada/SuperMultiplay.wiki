@@ -1,1 +1,11 @@
-Welcome to the SuperMultiplay wiki!
+## ゲームタイトル
+メイドバトルロワイヤル（仮）
+
+## 制作期間
+10月初めに行われる展示会まで
+
+## 制作人数
+5人　PG2人(廣瀨・山田) CG(足立・長嶋・日車)
+
+## 使用ツール
+UnrealEngine4　Maya　PhotoShop
